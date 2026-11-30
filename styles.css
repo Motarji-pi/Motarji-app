@@ -1,0 +1,150 @@
+
+:root {
+  --primary: #ff8a00;
+  --secondary: #1677ff;
+  --background: #101318;
+  --surface: #1b2028;
+  --text: #ffffff;
+  --muted: #a5adba;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  direction: ltr;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 5%;
+  background: var(--surface);
+  border-bottom: 1px solid #303743;
+}
+
+.logo {
+  color: var(--primary);
+  font-size: 27px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--primary);
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 35px auto;
+}
+
+.hero {
+  padding: 45px 25px;
+  background: linear-gradient(120deg, #202b3b, #11151d);
+  border-radius: 16px;
+}
+
+.hero h1 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+button {
+  background: var(--primary);
+  color: #111;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+input, select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #394352;
+  background: var(--surface);
+  color: white;
+  max-width: 100%;
+}
+
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.car-card {
+  background: var(--surface);
+  border: 1px solid #303743;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.car-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.car-card h3,
+.car-card p {
+  margin: 12px;
+}
+
+.price {
+  color: var(--primary);
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: var(--muted);
+  border-top: 1px solid #303743;
+  margin-top: 45px;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+}
